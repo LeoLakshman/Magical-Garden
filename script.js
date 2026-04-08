@@ -12,7 +12,7 @@ soundbutton.addEventListener("click", function() {
         }
         isMuted = !isMuted
 })
-
+ 
 const startbutton = document.getElementById("startbutton");
 // Starting Game by Click
 startbutton.addEventListener("click", function() {

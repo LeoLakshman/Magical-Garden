@@ -11,7 +11,7 @@ soundbutton.addEventListener("click", function() {
             soundbutton.style.filter = "brightness(40%)";
         }
         isMuted = !isMuted
-})
+}) 
  
 const startbutton = document.getElementById("startbutton");
 // Starting Game by Click

@@ -1,2 +1,31 @@
-# Magical-Garden
-The Magical Garden
+# The Magical Garden
+
+[![Live Demo](https://img.shields.io/badge/Live%20Web%20App-Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://magical-garden.onrender.com)
+[![HTML5](https://img.shields.io/badge/HTML5-CSS3%20%2B%20JS-E34F26?style=for-the-badge&logo=html5&logoColor=white)](#)
+
+An interactive web experience built with **HTML5**, **CSS3**, and **vanilla JavaScript**.
+
+---
+
+## Live Demo
+
+- **Open The Magical Garden:** https://magical-garden.onrender.com
+
+---
+
+## Project Structure
+
+```text
+Magical-Garden/
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+## Run Locally
+
+```bash
+python3 -m http.server 8000
+# Open http://localhost:8000
+```
